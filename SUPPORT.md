@@ -1,24 +1,24 @@
-# Supporting this project 💜
+# Supporting Rendra 🛡️
 
-Thank you for using this project and helping it grow.
+Thank you for helping make community moderation more accessible.
 
 ## Ways to help for free
 
-- ⭐ Star this repository.
-- 🐛 Report reproducible bugs with clear steps.
-- 💡 Suggest improvements and useful features.
-- 📣 Share the project with communities that may find it useful.
-- 🌍 Help improve documentation or translations.
-- 🧪 Test changes and report what works or breaks.
+- ⭐ Star this public project repository.
+- 🐛 Report bugs with clear reproduction steps.
+- 💡 Suggest improvements based on real moderation needs.
+- 📣 Share Rendra with communities that may benefit from it.
+- 🧪 Test the bot when invited or when a test build is made available.
+- 📝 Improve public documentation and translations.
 
 ## Financial support
 
 Financial contributions are not currently being accepted through this repository. If that changes, official information will be published by UNOfficial-development.
 
-Please be careful with unofficial donation links or accounts claiming to represent this project.
+Please be careful with unofficial donation links or accounts claiming to represent Rendra.
 
 ## Need help?
 
-For bugs and feature requests, use this repository's GitHub Issues page. For security-sensitive matters, follow [SECURITY.md](SECURITY.md).
+Use the [public GitHub Issues page](https://github.com/UNOfficial-development/Rendra/issues) for bug reports and suggestions. Do not post tokens or private community information.
 
-Thank you for being here. 💜
+Thank you for supporting free community tools!
